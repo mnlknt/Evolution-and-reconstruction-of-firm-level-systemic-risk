@@ -1,0 +1,18 @@
+This repository contains codes to reproduce the reconstruction and ESRI computation of paper **Evolution and determinants of firm-level systemic risk in local production networks **.
+The project also contains some sample randomly generated datasets to be used to run the codes.
+
+The project uses **R**.
+
+## Requirements
+- R >= 4.4
+
+## Installation R
+**Choose which to install based on operating system (see install_packages.R file), or use the renv.lock file**  
+Rscript install_packages.R
+
+
+### Additional information
+For further information on the ESRI computation and it's tunable parameters, refer to https://github.com/ch-diem/misestimation_from_aggregation
+
+### Notice
+This project uses code from repository misestimation_from_aggregation licensed under GPL-3.0.
