@@ -1,4 +1,6 @@
 This repository contains codes to reproduce the reconstruction and ESRI computation of paper **Evolution and determinants of firm-level systemic risk in local production networks **.
+Paper: [![DOI](https://img.shields.io/badge/DOI-10.1093%2Fpnasnexus%2Fpgag233-blue)](https://doi.org/10.1093/pnasnexus/pgag233)
+
 The project also contains some sample randomly generated datasets to be used to run the codes.
 
 The project uses **R**.
