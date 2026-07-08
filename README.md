@@ -1,5 +1,8 @@
-This repository contains codes to reproduce the reconstruction and ESRI computation of paper **Evolution and determinants of firm-level systemic risk in local production networks **.
+This repository contains codes to reproduce the reconstruction and ESRI computation of paper **Evolution and determinants of firm-level systemic risk in local production networks**.
+
 Paper: [![DOI](https://img.shields.io/badge/DOI-10.1093%2Fpnasnexus%2Fpgag233-blue)](https://doi.org/10.1093/pnasnexus/pgag233)
+<br>
+Project visualization: [![Project Page](https://img.shields.io/badge/Project%20Page-firm__systemic__risk-green)](https://www.riccardodiclemente.com/projects/firm_systemic_risk.html)
 
 The project also contains some sample randomly generated datasets to be used to run the codes.
 
